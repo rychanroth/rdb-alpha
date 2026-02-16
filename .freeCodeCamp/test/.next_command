@@ -177,3 +177,6 @@ help if
 ./countdown.sh 5
 help if
 help
+help [[expresiion]]
+help expression
+help [[ expression ]]
