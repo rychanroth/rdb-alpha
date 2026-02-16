@@ -151,3 +151,4 @@ echo read NAME
 ./questionnaire.sh
 echo -h
 echo --help
+man echo
