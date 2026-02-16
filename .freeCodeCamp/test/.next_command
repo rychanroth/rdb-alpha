@@ -132,3 +132,5 @@ __vsc_prompt_cmd_original
 ./questinnaire.sh
 /.questionnaire.sh
 ./questionnaire.sh
+__vsc_prompt_cmd_original
+ls --color=auto -l
