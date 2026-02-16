@@ -246,3 +246,5 @@ __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 -a countdown.sh
 [[ -a bad-file.txt ]]
 [[ -a bad_file.txt ]]
+help test
+[[ -x countdown.sh ]]
