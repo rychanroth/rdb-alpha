@@ -318,3 +318,5 @@ echo $LANG
 printenv
 declare -p
 echo $RANDOM
+./bingo.sh
+./bingo.sh
