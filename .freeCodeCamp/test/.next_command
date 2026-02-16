@@ -250,3 +250,5 @@ help test
 [[ -x countdown.sh ]]
 help [[ expression ]]
 [[ -x countdown.sh && 5 -le 4 ]]
+[[ -x countdown.sh || 6 -le 4 ]]
+[[ -x countdown.sh || 5 -le 4 ]]
