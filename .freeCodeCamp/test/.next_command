@@ -317,3 +317,4 @@ printenv
 echo $LANG
 printenv
 declare -p
+echo $RANDOM
