@@ -168,3 +168,5 @@ ls --color=auto -l
 help
 man if
 help if
+./countdown.sh
+./countdown.sh arg1
