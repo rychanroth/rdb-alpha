@@ -257,3 +257,4 @@ help [[ expression ]]
 help if
 help loop
 help
+./countdown.sh 10
