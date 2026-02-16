@@ -152,3 +152,4 @@ echo read NAME
 echo -h
 echo --help
 man echo
+man echo
