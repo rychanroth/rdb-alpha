@@ -142,3 +142,6 @@ ls --color=auto -l
 questionnaire.sh
 ./questionnaire.sh
 ./questionnaire.sh
+echo hi dawg
+echo "hi dawg"
+echo read NAME
