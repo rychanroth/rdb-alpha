@@ -145,3 +145,4 @@ questionnaire.sh
 echo hi dawg
 echo "hi dawg"
 echo read NAME
+./questionnaire.sh
