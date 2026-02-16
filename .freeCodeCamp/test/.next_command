@@ -149,3 +149,5 @@ echo read NAME
 ./questionaire.sh
 ./questionnaire.sh
 ./questionnaire.sh
+echo -h
+echo --help
