@@ -121,3 +121,5 @@ cd questionnaire.sh
 echo hello questionnare
 echo hello questionnaire
 sh questionnaire.sh
+bash questionnare.sh
+bash questionnaire.sh
