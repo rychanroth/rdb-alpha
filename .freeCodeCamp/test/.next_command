@@ -535,3 +535,4 @@ chmod -x five.sh
 chmod +x five.sh
 ./five.sh
 ./questionnaire.sh
+./five.sh
