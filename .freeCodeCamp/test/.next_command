@@ -489,3 +489,6 @@ declare -p ARR
 ./fortune.sh
 help
 help function
+./fortune.sh
+./fortune.sh
+./fortune.sh
