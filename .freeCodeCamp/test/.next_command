@@ -500,3 +500,10 @@ help
 help until
 ./fortune.sh
 help [[ expression ]]
+[[ $1 == "hello" ]]
+hello
+echo hello
+[[ $1 == "hello" ]]
+echo [ hello == hello ]]
+echo [[ hello == hello ]]
+[[ hello == hello ]]
