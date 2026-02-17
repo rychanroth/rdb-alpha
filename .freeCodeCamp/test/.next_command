@@ -527,3 +527,4 @@ echo $VAR
 ./fortunesh
 ./fortune.sh
 ./fortune.sh
+./fortune.sh sf
