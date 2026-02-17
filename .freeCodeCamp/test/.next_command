@@ -547,3 +547,7 @@ type then
 type bash
 type psql
 type ./five.sh
+./countdown.sh
+./countdown.sh 0
+./countdown.sh 1
+exit
