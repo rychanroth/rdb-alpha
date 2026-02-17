@@ -499,3 +499,4 @@ help loop
 help
 help until
 ./fortune.sh
+help [[ expression ]]
