@@ -472,3 +472,9 @@ ls --color=auto
 ./bingo.sh
 ./bingo.sh
 touch fortune.sh
+chmod -x
+chmoc -x fortune.sh
+chmod -x fortune.sh
+chmod fortune.sh
+chmod fortune.sh -x
+chmod +x fortune.sh
