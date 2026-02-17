@@ -507,3 +507,4 @@ echo hello
 echo [ hello == hello ]]
 echo [[ hello == hello ]]
 [[ hello == hello ]]
+[[ hello == world ]]
