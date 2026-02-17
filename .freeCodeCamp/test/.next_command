@@ -479,3 +479,4 @@ chmod fortune.sh
 chmod fortune.sh -x
 chmod +x fortune.sh
 ./fortune.sh
+ARR=("a" "b" "c")
