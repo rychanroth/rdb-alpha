@@ -523,3 +523,7 @@ echo $VAR
 [[ $VAR =~ \?$ ]]
 [[ test? =~ \?$ ]]
 ./fortune.sh
+./fortune.sh
+./fortunesh
+./fortune.sh
+./fortune.sh
